@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>ROCK PAPER SCISSORS GAME</h1>
+      <hr />
+    </header>
+    <main>
+      <div class="game-area">
+        <div class="options-section">
+          <div  class="options">
+            <img src="/Rock Paper Scissor/Rock.PNG" alt="Rock" id="rock"/>
+            <p>Rock</p>
+          </div>
+          <div  class="options">
+            <img src="/Rock Paper Scissor/Paper.PNG" alt="Paper" id="paper"/>
+            <p>Paper</p>
+          </div>
+          <div  class="options">
+            <img src="/Rock Paper Scissor/Scissor.PNG" alt="Scissor" id="scissors"/>
+            <p>Scissors</p>
+          </div>
+        </div>
+
+        <div class="msg-area">
+          <p id="msg">Choose Your move</p>
+        </div>
+
+        <div class="score-board">
+          <div class="panel">
+            <h3>Your Score</h3>
+            <p class="score" id="user-score">0</p>
+          </div>
+          <div class="panel">
+            <h3>Computer Score</h3>
+            <p class="score" id="comp-score">0</p>
+          </div>
+        </div>
+
+        <div class="reset">
+          <button id="reset-btn">Reset Game</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>©️Gautam Kumar 2025</p>
+    </footer>
+  </body>
+</html>

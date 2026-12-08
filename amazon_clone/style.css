@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  border: border-box;
+}
+
+/* underline on hover */
+.opt:hover{
+  text-decoration: white underline;
+}
+
+.navbar {
+  height: 60px;
+  background-color: #121212;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.logo {
+  height: 50px;
+  width: 100px;
+  background-size: cover;
+  background-image: url(/Amazon_clone/logo_dark.jpg);
+}
+
+/*nav address*/
+.add-first {
+  font-size: 14px;
+  margin-left: 15px;
+}
+
+.add-second {
+  font-size: 16px;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+.loc-logo {
+  display: flex;
+}
+
+/* nav search */
+.nav-search {
+  display: flex;
+  justify-content: space-evenly;
+  width: 620px;
+  height: 40px;
+  border: 4px;
+}
+
+.search-select {
+  width: 50px;
+  align-items: center;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border: none;
+}
+
+.search-input {
+  width: 100%;
+  font-size: 1rem;
+  border: none;
+}
+
+.search-icon {
+  width: 60px;
+  display: flex;
+  font-size: 25px;
+  background-color: rgb(225, 161, 12);
+  color: black;
+  align-items: center;
+  justify-content: center;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.nav-search:hover {
+  border: 2px solid orange;
+  border-radius: 4px;
+}
+
+/* nav sign in */
+.nav-first {
+  font-size: 0.65rem;
+}
+
+.nav-second {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* cart */
+.nav-cart {
+  display: flex;
+}
+
+.cart-logo {
+  font-size: 35px;
+}
+
+.cart-text {
+  padding-top: 20px;
+}
+
+/* panel */
+.panel {
+  height: 40px;
+  background-color: #222f3d;
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.menu {
+  display: flex;
+}
+
+.panel-opt p {
+  display: inline;
+  font-size: 0.85rem;
+  margin-left: 15px;
+}
+
+.panel-opt {
+  width: 70%;
+  justify-content: left;
+}
+
+.panel-deals {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* hero section */
+.hero-section {
+  background-image: url("/Amazon_clone/hero_banner.jpg");
+  height: 400px;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-msg {
+  background-color: white;
+  color: black;
+  height: 40px;
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.hero-msg a {
+  text-decoration: none;
+}
+
+/* shop section */
+.shop-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color: rgb(250, 228, 103);
+}
+
+.box {
+  height: 400px;
+  width: 23%;
+  margin-top: 15px;
+  background-color: white;
+}
+
+.box-content {
+  margin: 20px;
+}
+
+.box-img {
+  height: 300px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.box-content a {
+  text-decoration: none;
+}
+
+.box-content h2 {
+  font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 15px;
+}
+
+.foot-backtotop {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #222f3d;
+}
+
+.foot-backtotop a {
+  text-decoration: none;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.foot-menu-section {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #121212;
+  color: white;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.foot-menu a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.828);
+  font-size: 0.8rem;
+}
+
+.foot-menu a:hover {
+  text-decoration: underline;
+}
+
+.foot-menu li {
+  list-style-type: none;
+  line-height: 1.3rem;
+}
+
+.foot-logo-section {
+  height: 100px;
+  display: flex;
+  background-color: #121212;
+  align-items: center;
+  justify-content: center;
+}
+
+.foot-logo {
+  background-image: url(/Amazon_clone/logo_dark.jpg);
+  height: 60px;
+  width: 120px;
+  background-size: cover;
+}
+
+.foot-copyright-section {
+  background-color: #121212;
+  height: 100px;
+  display: flex;
+  color: rgba(255, 255, 255, 0.881);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.foot-pages a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.841);
+  margin-right: 10px;
+  font-size: 0.85rem;
+}
+
+.foot-pages a:hover{
+  text-decoration: underline;
+}
+
+.foot-copyright {
+  font-size: 0.7rem;
+  margin-top: 10px;
+}

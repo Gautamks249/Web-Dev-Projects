@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="/Tasks/Style.css" />
+    <script src="/Tasks/script.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav-bar">
+          <div class="logo">
+            <h2>Gautam</h2>
+          </div>
+          <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+          <div class="nav-items" id="nav-items">
+            <ul>
+              <li>Home</li>
+              <li>About</li>
+              <li>Skills</li>
+              <li>Projects</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-banner">
+          <div class="hero-content">
+            <h3>Full Stack Developer</h3>
+            <h1>Creative Solutions,<br /><span> Exceptional</span> Code</h1>
+            <p>
+              I build stunning digital experiences that combines beauty with
+              functionality.
+            </p>
+            <div class="hero-btn">
+              <button class="left">View Projects</button>
+              <button class="right">Let's Talk</button>
+            </div>
+          </div>
+          <div class="hero-img">
+            <img src="/Tasks/image.png" alt="Gautam" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h3>ABOUT ME</h3>
+        <h1>Delivering Quality <span>Solutions</span></h1>
+        <div class="about-con">
+          <div class="about-img-con">
+            <div class="about-img">
+              <img src="/Tasks/image.png" alt="Gautam" />
+            </div>
+            <div class="about-badge">
+              <div class="badge-content">
+                <h3>15+</h3>
+                <p>Projects</p>
+              </div>
+              <div class="badge-content">
+                <h3>10+</h3>
+                <p>Clients</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content-con">
+            <p>
+              I'm a passionate developer with expertise in creating modern,
+              responsive web applications.
+            </p>
+            <p>
+              My approach combines technical expertise with an eye for design,
+              ensuring that every project not only functions flawlessly but also
+              looks exceptional. I believe in creating digital experiences that
+              leaves a lasting impression.
+            </p>
+
+            <div class="about-skills">
+              <div class="about-skill-inner">
+                <div class="skill">
+                  <div class="skill-img">
+                    <i class="fa-solid fa-code"></i>
+                  </div>
+                  <div class="skill-content">
+                    <h3>Clean Code</h3>
+                    <p>Well-structured & maintainable</p>
+                  </div>
+                </div>
+                <div class="skill">
+                  <div class="skill-img">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                  </div>
+                  <div class="skill-content">
+                    <h3>Responsive Design</h3>
+                    <p>Works on all devices</p>
+                  </div>
+                </div>
+              </div>
+              <div class="about-skill-inner">
+                <div class="skill">
+                  <div class="skill-img">
+                    <i class="fa-solid fa-rocket"></i>
+                  </div>
+                  <div class="skill-content">
+                    <h3>Performance</h3>
+                    <p>Lightning fast loading</p>
+                  </div>
+                </div>
+                <div class="skill">
+                  <div class="skill-img">
+                    <i class="fa-solid fa-arrow-up-right-dots"></i>
+                  </div>
+                  <div class="skill-content">
+                    <h3>SEOFriendly</h3>
+                    <p>For better visibility</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-contact">
+              <button>
+                <i class="fa-solid fa-phone"></i>
+                Contact Me
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section">
+        <h3>MY SKILLS</h3>
+        <h1>Technical <span>Expertise</span></h1>
+        <div class="skills-container">
+          <div class="skills-left">
+            <p>
+              I specialize in modern web development technologies, creating
+              seamless user experince through clean code and efficient design.
+            </p>
+
+            <div class="progress-con">
+              <div class="progress-content">
+                <div>HTML/CSS</div>
+                <div>95%</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="progress-con">
+              <div class="progress-content">
+                <div>JavaScript</div>
+                <div>90%</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="progress-con">
+              <div class="progress-content">
+                <div>React.js</div>
+                <div>85%</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="progress-con">
+              <div class="progress-content">
+                <div>Node.js</div>
+                <div>80%</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="progress-con">
+              <div class="progress-content">
+                <div>WordPress/CMS</div>
+                <div>90%</div>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-right">
+            <div class="skills-boxes">
+              <div class="slills-box">
+                <i class="fa-brands fa-html5"></i>
+                <p>HTML5</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-brands fa-css3-alt"></i>
+                <p>CSS3</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-brands fa-react"></i>
+                <p>React</p>
+              </div>
+            </div>
+
+            <div class="skills-boxes">
+              <div class="slills-box">
+                <i class="fa-brands fa-node"></i>
+                <p>Node.js</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-brands fa-bootstrap"></i>
+                <p>Bootstrap</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-solid fa-database"></i>
+                <p>MongoDB</p>
+              </div>
+            </div>
+
+            <div class="skills-boxes">
+              <div class="slills-box">
+                <i class="fa-brands fa-git-alt"></i>
+                <p>Git</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-brands fa-wordpress"></i>
+                <p>WordPress</p>
+              </div>
+
+              <div class="slills-box">
+                <i class="fa-brands fa-js"></i>
+                <p>JavaScript</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="my-work-section">
+        <div class="my-work-con">
+          <h3>MY WORK</h3>
+          <h1>Featured <span>Projects</span></h1>
+        </div>
+
+        <div class="my-work-cards">
+          <div class="my-work-card">
+            <div class="work-img">
+              <img src="/Tasks/e-commerce.png" alt="e-commerce" />
+            </div>
+            <div class="work-con">
+              <div class="work-labels">
+                <p class="label1">Bootstrap</p>
+                <p class="label2">Node.js</p>
+                <p class="label2">Javascript</p>
+              </div>
+              <div class="work-content">
+                <h3>E-Commerce Platform</h3>
+                <p>
+                  Fully responsive e-commerce website with product filtering,
+                  shopping cart and payment integration.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="my-work-card">
+            <div class="work-img">
+              <img src="/Tasks/portfolio.png" alt="portfolio" />
+            </div>
+            <div class="work-con">
+              <div class="work-labels">
+                <p class="label1">Wordpress</p>
+                <p class="label2">PHP</p>
+                <p class="label2">CSS</p>
+              </div>
+              <div class="work-content">
+                <h3>Portfolio Theme</h3>
+                <p>
+                  A custom wordpress theme designed for creative professionals
+                  to showcase their portfolio work and get leads.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="my-work-card">
+            <div class="work-img">
+              <img src="/Tasks/task-management.png" alt="task-management" />
+            </div>
+            <div class="work-con">
+              <div class="work-labels">
+                <p class="label1">Bootstrap</p>
+                <p class="label2">Node.js</p>
+                <p class="label2">Javascript</p>
+              </div>
+              <div class="work-content">
+                <h3>Task Management App</h3>
+                <p>
+                  A lightweight task management application with drag-and-drop
+                  interface and team collaboration features.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section">
+        <div class="my-work-con">
+          <h3>CLIENT FEEDBACK</h3>
+          <h1>What <span>Clients</span> Say</h1>
+        </div>
+        <div class="testimonial-con">
+          <div class="testimonial">
+            <div class="title-con">
+              <div class="title-img">
+                <h2>M</h2>
+              </div>
+              <div class="title">
+                <h3>Muhammad Yousaf</h3>
+                <p>Web Developer</p>
+              </div>
+            </div>
+            <div class="feedback">
+              <p>
+                "Gautam transformed our online presence with clean code and
+                intutive design. Our conversion rates increased by 40% within
+                first month!"
+              </p>
+            </div>
+          </div>
+
+          <div class="testimonial">
+            <div class="title-con">
+              <div class="title-img">
+                <h2>S</h2>
+              </div>
+              <div class="title">
+                <h3>Sarah Johnson</h3>
+                <p>CEO, Smart Tech</p>
+              </div>
+            </div>
+            <div class="feedback">
+              <p>
+                "Working with Gautam was a pleasure. He understood our brand a
+                delivered a website that perfectly represents our company's
+                vision and values."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-banners">
+          <div class="testimonial-banner">
+            <div class="banner-header">
+              <h2>98</h2>
+              <span>%</span>
+            </div>
+            <p>Client Satisfaction</p>
+          </div>
+
+          <div class="testimonial-banner">
+            <div class="banner-header">
+              <h2>87</h2>
+              <span>%</span>
+            </div>
+            <p>Performance Boost</p>
+          </div>
+
+          <div class="testimonial-banner">
+            <div class="banner-header">
+              <h2>15</h2>
+              <span>+</span>
+            </div>
+            <p>Happy Clients</p>
+          </div>
+
+          <div class="testimonial-banner">
+            <div class="banner-header">
+              <h2>10</h2>
+              <span>+</span>
+            </div>
+            <p>Projects Completed</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="my-work-con">
+          <h3>CONTACT ME</h3>
+          <h1>Let's <span>Connect</span></h1>
+        </div>
+        <div class="contact-con">
+          <div class="contact-details">
+            <h2>Get in touch</h2>
+            <p>
+              Have a project in mind? Let's create something amazing together.
+              Feel free to reach out through any of these channels.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-logo">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact">
+                <h3>Email</h3>
+                <p>wpexpertgautam@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-logo">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact">
+                <h3>Phone</h3>
+                <p>+91 7518672485</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-logo">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact">
+                <h3>Location</h3>
+                <p>Uttar Pradesh, India</p>
+              </div>
+            </div>
+
+            <div class="contact-social-icons">
+              <i class="fa-brands fa-github"></i>
+              <i class="fa-brands fa-linkedin-in"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+          </div>
+          <div class="contact-form-con">
+            <form class="contact-form">
+              <div class="name-mail-field">
+                <div class="name-mail-field-col">
+                  <label for="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+                <div class="name-mail-field-col">
+                  <label for="email">Your Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+              </div>
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter subject"
+                required
+              />
+
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Type your message"
+                rows="5"
+                required
+              ></textarea>
+
+              <button type="submit">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section class="footer-section">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <h2>G</h2>
+            <p>© 2025 Gautam. All rights reserved.</p>
+          </div>
+
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li>Home</li>
+              <li>About</li>
+              <li>Projects</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h3>Get in Touch</h3>
+            <p>Let's create something amazing together!</p>
+            <p style="color: blueviolet">wpexpertgautam@gmail.com</p>
+          </div>
+
+          <div class="footer-social-icons">
+            <h3>Follow Me</h3>
+            <div class="contact-social-icons">
+              <i class="fa-brands fa-github"></i>
+              <i class="fa-brands fa-linkedin-in"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-end">
+          <div class="footer-left">
+            <p>Created with passion by <span>Gautam</span></p>
+          </div>
+
+          <div class="footer-right">
+            <ul>
+              <li>Go to Home</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --body-bg: #f0dfb1;
+  --btn-bg: #a5438e;
+}
+
+body {
+  background-color: var(--body-bg);
+}
+
+header {
+  margin: 1rem;
+}
+header h1 {
+  margin: 1rem 1rem;
+  text-align: center;
+}
+
+header hr {
+  height: 5px;
+  width: 80%;
+  background-color: var(--btn-bg);
+  margin: 0 auto;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 0.5rem;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  border-bottom: 2px solid var(--btn-bg);
+}
+
+.input-field p {
+  font-size: 0.9rem;
+}
+
+#input-amount {
+  padding: 0.5rem;
+  font-weight: 600;
+  font-size: 1.2rem;
+  border-radius: 0.5rem;
+}
+
+.flags-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.flags {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.flags img {
+  width: 40px;
+}
+
+.flags select {
+    font-weight: 700;
+}
+.exchange-icon i {
+  margin-top: 25px;
+  font-size: 30px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#submit-btn {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  width: 100%;
+  padding: 0.5rem;
+  background-color: var(--btn-bg);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+}
