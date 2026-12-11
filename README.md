@@ -4,13 +4,13 @@ A collection of responsive front-end projects built with HTML, CSS, and JavaScri
 
 ## Projects
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Currency Converter](./Currency_Converter/) | Convert amounts between currencies using an interactive interface. | HTML, CSS, JavaScript |
-| [Rock Paper Scissors](./Rock_Paper_Scissors_Game/) | A browser-based Rock-Paper-Scissors game against the computer. | HTML, CSS, JavaScript |
-| [Tic-Tac-Toe](./Tic_Tac_Toe_Game/) | A classic two-player Tic-Tac-Toe game. | HTML, CSS, JavaScript |
-| [Amazon Clone](./amazon_clone/) | A static recreation of an Amazon-style shopping homepage. | HTML, CSS |
-| [Portfolio Website](./portfolio_website/) | A personal portfolio showcasing projects, skills, and profile information. | HTML, CSS, JavaScript |
+| Preview | Project | Description | Technologies |
+| --- | --- | --- | --- |
+| <img src="./Currency_Converter/Currency%20Converter-fpscreenshot.png" alt="Currency Converter preview" width="240"> | [Currency Converter](./Currency_Converter/) | Convert amounts between currencies using an interactive interface. | HTML, CSS, JavaScript |
+| <img src="./Rock_Paper_Scissors_Game/Rock%20Paper%20Scissors%20Game-fpscreenshot.png" alt="Rock Paper Scissors preview" width="240"> | [Rock Paper Scissors](./Rock_Paper_Scissors_Game/) | A browser-based Rock-Paper-Scissors game against the computer. | HTML, CSS, JavaScript |
+| <img src="./Tic_Tac_Toe_Game/Tic-Tac%20Toe-fpscreenshot.png" alt="Tic-Tac-Toe preview" width="240"> | [Tic-Tac-Toe](./Tic_Tac_Toe_Game/) | A classic two-player Tic-Tac-Toe game. | HTML, CSS, JavaScript |
+| <img src="./amazon_clone/Amazon-fpscreenshot.png" alt="Amazon Clone preview" width="240"> | [Amazon Clone](./amazon_clone/) | A static recreation of an Amazon-style shopping homepage. | HTML, CSS |
+| <img src="./portfolio_website/Portfolio-fpscreenshot.png" alt="Portfolio Website preview" width="240"> | [Portfolio Website](./portfolio_website/) | A personal portfolio showcasing projects, skills, and profile information. | HTML, CSS, JavaScript |
 
 ## Technologies
 
